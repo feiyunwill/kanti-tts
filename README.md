@@ -218,7 +218,6 @@ A real ESP32-C3, an LM386 amplifier and a small speaker. The chip needs about 6 
 
 - [warp-tts](https://github.com/chuanqisun/warp-tts) ([live demo](https://chuanqisun.github.io/warp-tts/)) wrapped Kanti Tiny in a WebAssembly SIMD kernel, so you can scrub or jump to any word in real time.
 
-
 ## Bugs and pull requests
 
 - **A word or number read wrong:** [open an issue](https://github.com/kantiai/kanti-tts/issues) with the exact sentence you typed.
